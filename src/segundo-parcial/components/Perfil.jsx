@@ -1,44 +1,49 @@
 
 function Perfil() {
   return (
-    <section id="perfil" className="container-fluid bg-light py-5">
-      <div className="container">
-        <div className="row align-items-center">
-          <div className="col-md-4 text-center">
-            <img
-              src="/perfil.png"
-              className="rounded-circle img-fluid shadow"
-              style={{ width: "220px", height: "220px", objectFit: "cover" }}
-              alt="Fotografía de Jerónimo Larrotta León"
-            />
+    <section id="perfil" className="profile-section">
+      <div className="container py-5">
+        <div className="row align-items-center min-vh-75">
+          <div className="col-md-5 text-center mb-4 mb-md-0">
+            <div className="profile-image-wrapper">
+              <img
+                src={`${import.meta.env.BASE_URL}perfil.png`}
+                className="profile-image"
+                alt="Fotografía de Jerónimo Larrotta León"
+              />
+            </div>
           </div>
 
-          <div className="col-md-8 text-center text-md-start mt-4 mt-md-0">
-            <span className="badge bg-primary mb-2">
+          <div className="col-md-7 text-center text-md-start">
+            <span className="profile-label">
               Estudiante de Ingeniería de Sistemas
             </span>
 
-            <h1 className="fw-bold">Jerónimo Larrotta León</h1>
+            <h1 className="profile-title mt-3">
+              Jerónimo Larrotta León
+            </h1>
 
-            <p className="lead">
+            <h4 className="profile-subtitle">
+              Ingeniería de Sistemas | UFPSO
+            </h4>
+
+            <p className="profile-description mt-4">
               Estudiante de Ingeniería de Sistemas interesado en la tecnología,
               la programación y el desarrollo de soluciones digitales.
             </p>
 
-            <p>
-              <i className="bi bi-geo-alt-fill"></i> Colombia
-            </p>
+            <div className="profile-contact mt-4">
+              <p>
+                <i className="bi bi-geo-alt-fill"></i> Colombia
+              </p>
+              <p>
+                <i className="bi bi-envelope-fill"></i>{" "}
+                jlarrotal@ufpso.edu.co
+              </p>
+            </div>
 
-            <p>
-              <i className="bi bi-envelope-fill"></i>{" "}
-              jlarrotal@ufpso.edu.co
-            </p>
-
-            <a
-              href="mailto:jlarrotal@ufpso.edu.co"
-              className="btn btn-primary"
-            >
-              <i className="bi bi-envelope"></i> Contactarme
+            <a href="#contacto" className="btn btn-profile mt-3">
+              Contáctame <i className="bi bi-arrow-right"></i>
             </a>
           </div>
         </div>

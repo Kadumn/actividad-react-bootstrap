@@ -4,8 +4,8 @@ import Perfil from "./components/Perfil";
 import SobreMi from "./components/SobreMi";
 import Formacion from "./components/Formacion";
 import Habilidades from "./components/Habilidades";
-import Footer from "./components/Footer";
 import Contacto from "./components/Contacto";
+import Footer from "./components/Footer";
 
 function App() {
   return (
@@ -15,8 +15,8 @@ function App() {
       <SobreMi />
       <Formacion />
       <Habilidades />
-      <Footer />
       <Contacto />
+      <Footer />
     </>
   );
 }
