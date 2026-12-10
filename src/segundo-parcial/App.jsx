@@ -5,6 +5,7 @@ import SobreMi from "./components/SobreMi";
 import Formacion from "./components/Formacion";
 import Habilidades from "./components/Habilidades";
 import Footer from "./components/Footer";
+import Contacto from "./components/Contacto";
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
       <Formacion />
       <Habilidades />
       <Footer />
+      <Contacto />
     </>
   );
 }
